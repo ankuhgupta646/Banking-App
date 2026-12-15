@@ -1,4 +1,26 @@
 # Banking App 
+
+
+## 📱 App Screenshots
+### 1. Splash
+![Splash](Screenshots/Splash.png)
+
+### 2. Login
+![Budget](Screenshots/Login.png)
+
+### 3. Home
+![Home](Screenshots/Home.png)
+
+### 4. Payments
+![Payments](Screenshots/Payments.png)
+
+### 5. Cards
+![Cards](Screenshots/Cards.png)
+
+### 6. Profile
+![Profile](Screenshots/Profile.png)
+
+
 A small iOS banking demo built with **SwiftUI**, **MVVM** and **async/await**.
 Mock login, a home dashboard with pull-to-refresh, account details and a profile tab.
 
